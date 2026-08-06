@@ -1,0 +1,80 @@
+*{
+    margin:0px;
+    padding:0px;
+}
+#container{
+    height: 1000px;
+    width: 1200px;
+    margin:0.5em;
+    padding: 0.5em;
+}
+#header{
+    height: 10%;
+    margin:0.5em;
+    background: rgba(88, 113, 188, 0.267);
+    font-size:2em;
+    color:#FFFFFF;
+    text-align:center;
+    border-radius: 0.5em;
+}
+#nav{
+    height:5%;
+    margin:0.5em;
+    background: rgba(80, 188, 172, 0.267);
+    font-size:2em;
+    color:#FFFFFF;
+    text-align:center;
+    border-radius: 0.5em;
+}
+#content{
+    height:20%;
+    font-size:2em;
+    color:#FFFFFF;
+    text-align:center;
+}
+#section{
+    float:left;
+    width:63%;
+    height:95%;
+    margin:0.5em;
+    background: rgba(80, 188, 172, 0.267);
+    border-radius: 0.5em;
+}
+#aside{
+    float:right;
+    width:31%;
+    height:95%;
+    margin:0.5em;
+    background: rgba(155, 174, 222, 0.267);
+    border-radius: 0.5em;
+}
+.article{
+    width:95%;
+    height:20%;
+    margin:0.5em;
+    background: rgba(29, 83, 217, 0.267);
+    border-radius: 0.5em;
+}
+#footer{
+    height:15%;
+    margin:0.5em;
+    background: rgba(29, 83, 217, 0.267);
+    border-radius: 0.5em;
+    font-size:2em;
+    color:#FFFFFF;
+    text-align:center;
+}
+input[type="text"]{
+    border: 2px solid #bc6dcc;
+    text-align: center;
+    height: 30px;
+    width:220px; 
+    font-size: 24px;
+}
+#boton{
+    background: #8a67db; 
+    height: 30px;
+    width:220px; 
+    font-size: 24px;
+    color: #FFFFFF;
+}

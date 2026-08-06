@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Operaciones Básicas con JavaScript</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="container">
+        <div id="header">HEADER</div>
+        <div id="nav">Escoge una operacion y dale click en el boton Calcular</div>
+        <div id="content">
+            <form class=""centrar>
+                <input type="text" id="num1" placeholder="Digite un número">
+                <select name="" id="operador">
+                    <option value="+">+</option>
+                    <option value="-">-</option>
+                    <option value="*">*</option>
+                    <option value="/">/</option>
+                </select>
+                <input type="text" id="num2" placeholder="Digite un número">
+                <p>
+                    <input type="text" id="resultado" placeholder="Resultado">
+                </p>
+                <p>
+                    <input type="button" value="Calcular" onclick="f_operar()" id="boton">
+                </p>     
+            </form>
+        </div>
+        <div id="footer">&copy;Copyrigth</div>
+    </div>
+    <script src="operaciones.js"></script>   
+</body>
+</html>
